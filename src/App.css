@@ -1,0 +1,89 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+fieldset {
+  border: none;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.shoppinglist-app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  background-color: #f5f5f5;
+  padding: 2rem;
+  border-radius: 30px;
+  width: 260px;
+}
+
+.shoppinglist-app h1 {
+  color: #080808;
+  font-size: 2rem;
+}
+
+.shoppinglist {
+  list-style: none;
+  padding: 0rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.shoppinglist li {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+}
+
+.shoppinglist li section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 0.75rem;
+}
+
+.shoppinglist li label {
+  flex-grow: 1;
+  text-align: left;
+  padding: 5px;
+}
+
+
+
+.checked {
+  text-decoration: line-through;
+}
+
+button {
+  background-color: #1a1a1a;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.error-message {
+  color: red;
+  font-size: 0.8rem;
+  font-style: italic;
+}
+
+.amount-label-display-none {
+  display: none;
+}
+
+.shop-item-amount {
+  width: 3rem;
+  text-align: center;
+  padding: 5px;
+}
